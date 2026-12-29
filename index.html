@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cajas René Gómez | Soluciones de Embalaje y Logística Industrial</title>
+  <meta name="description" content="Cajas René Gómez: fabricación, asistencia operativa, flujos omnicanal y alianzas estratégicas para la industria y el comercio.">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/modules.css">
+</head>
+<body>
+
+  <!-- Navegación fija -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="brand">
+        <span class="brand-mark">CRG</span>
+        <span class="brand-name">Cajas <strong>René Gómez</strong></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#omnicanal">Omnicanal</a>
+        <a href="#asistencia">Asistencia</a>
+        <a href="#teclado-ia">Teclado IA</a>
+        <a href="#alianzas">Alianzas</a>
+        <a href="#asistencia" class="btn btn-sm btn-primary">Cotizar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="badge">Autonomía Operativa · Industria & Comercio</span>
+          <h1>Ingeniería en cajas y respuesta logística en tiempo real.</h1>
+          <p>Soluciones a medida en cartón y embalaje industrial, integradas con atención omnicanal, asistencia en terreno y consola rápida de requerimientos.</p>
+          <div class="hero-actions">
+            <a href="#teclado-ia" class="btn btn-primary">Abrir Teclado IA</a>
+            <a href="#omnicanal" class="btn btn-ghost">Ver canales</a>
+          </div>
+        </div>
+        <div class="hero-card reveal">
+          <div class="stat-grid">
+            <div class="stat">
+              <strong>24/7</strong>
+              <span>Recepción de pedidos</span>
+            </div>
+            <div class="stat">
+              <strong>100%</strong>
+              <span>Medidas personalizadas</span>
+            </div>
+            <div class="stat">
+              <strong>+4</strong>
+              <span>Canales integrados</span>
+            </div>
+            <div class="stat">
+              <strong>Express</strong>
+              <span>Despacho RM y regiones</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Módulo 1: Estructura omnicanal y flujos de comunicación -->
+    <section id="omnicanal" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 · Conectividad</span>
+          <h2>Estructura Omnicanal y Flujos de Comunicación</h2>
+          <p>Todos los requerimientos ingresan a un flujo unificado para evitar pérdidas de tiempo entre cotización, producción y despacho.</p>
+        </div>
+        <div class="cards-grid" id="omnicanalGrid"></div>
+      </div>
+    </section>
+
+    <!-- Módulo 2: Módulos operativos completos de asistencia -->
+    <section id="asistencia" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 · Operaciones</span>
+          <h2>Módulos Operativos de Asistencia</h2>
+          <p>Soporte directo para clientes industriales, pymes y logística de última milla.</p>
+        </div>
+        <div class="ops-layout">
+          <div class="ops-list" id="asistenciaGrid"></div>
+          <form class="ops-form reveal" id="ticketForm">
+            <h3>Solicitud Rápida de Asistencia</h3>
+            <label for="reqTipo">Tipo de requerimiento</label>
+            <select id="reqTipo" required>
+              <option value="cotizacion">Cotización de cajas a medida</option>
+              <option value="despacho">Seguimiento / Coordinación de despacho</option>
+              <option value="tecnico">Asesoría técnica de resistencia y embalaje</option>
+              <option value="urgencia">Reposición urgente</option>
+            </select>
+            <label for="reqDetalle">Detalle (medidas, cantidad o consulta)</label>
+            <textarea id="reqDetalle" rows="3" placeholder="Ej: 500 cajas 40x30x30 cm, cartón doble corrugado..." required></textarea>
+            <button type="submit" class="btn btn-primary btn-block">Generar Orden de Atención</button>
+            <p class="form-status" id="ticketStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Módulo 3: Interfaz de teclado IA -->
+    <section id="teclado-ia" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 · Interacción Rápida</span>
+          <h2>Interfaz de Teclado IA</h2>
+          <p>Selecciona comandos rápidos o escribe tu consulta para obtener respuestas estimadas al instante.</p>
+        </div>
+        <div class="ai-console reveal">
+          <div class="ai-screen" id="aiScreen" aria-live="polite">
+            <div class="ai-msg bot">
+              <strong>Asistente CRG:</strong> Listo para operar. Usa las teclas rápidas o ingresa una consulta sobre medidas, stock, tiempos o alianzas.
+            </div>
+          </div>
+          <div class="ai-keypad" id="aiKeypad"></div>
+          <div class="ai-input-row">
+            <input type="text" id="aiInput" placeholder="Escribe aquí (ej: cajas para e-commerce, retiro en fábrica)...">
+            <button type="button" id="aiSend" class="btn btn-primary">Enviar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Módulo 4: Tarjetas de alianzas estratégicas y co-branding -->
+    <section id="alianzas" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 · Ecosistema</span>
+          <h2>Alianzas Estratégicas y Co-Branding</h2>
+          <p>Espacio independiente preparado para integraciones comerciales, proveedores certificados y campañas conjuntas.</p>
+        </div>
+        <div class="cards-grid" id="alianzasGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Módulo 5: Footer legal consolidado -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">
+          <span class="brand-mark">CRG</span>
+          <span class="brand-name">Cajas <strong>René Gómez</strong></span>
+        </div>
+        <p class="footer-note">Marca y plataforma independientes. Todos los datos operan de forma autónoma sin cruce con terceros desarrollos.</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul class="footer-links">
+          <li><a href="#omnicanal">Estructura Omnicanal</a></li>
+          <li><a href="#asistencia">Asistencia Operativa</a></li>
+          <li><a href="#teclado-ia">Teclado IA</a></li>
+          <li><a href="#alianzas">Alianzas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal y Cumplimiento</h4>
+        <ul class="footer-links">
+          <li><a href="#privacidad" data-legal="privacidad">Política de Privacidad</a></li>
+          <li><a href="#terminos" data-legal="terminos">Términos y Condiciones</a></li>
+          <li><a href="#propiedad" data-legal="propiedad">Propiedad Intelectual</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="yearNow"></span> Cajas René Gómez. Todos los derechos reservados.</span>
+      <span>Santiago, Chile · Arquitectura Modular Autónoma</span>
+    </div>
+  </footer>
+
+  <!-- Scripts modulares -->
+  <script src="js/data-crg.js" defer></script>
+  <script src="js/ui-core.js" defer></script>
+  <script src="js/ai-keypad.js" defer></script>
+</body>
+</html>
